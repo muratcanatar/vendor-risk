@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# .NET build artifacts
+**/bin/
+**/obj/
+
+# Next.js / Node.js artifacts
+frontend/node_modules/
+frontend/.next/
+
+# Local env and logs
+*.log
+frontend/.env.local
